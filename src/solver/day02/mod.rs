@@ -1,4 +1,7 @@
-use std::{collections::{HashMap, hash_map::Entry}, str::Chars};
+use std::{
+    collections::{HashMap, hash_map::Entry},
+    str::Chars,
+};
 
 use itertools::Itertools;
 
@@ -20,7 +23,11 @@ struct DistanceFinder(HashMap<char, usize>);
 impl DistanceFinder {
     fn new() -> DistanceFinder {
         DistanceFinder(
-            "roygbv".chars().enumerate().map(|(pos, c)|(c, pos)).collect()
+            "roygbv"
+                .chars()
+                .enumerate()
+                .map(|(pos, c)| (c, pos))
+                .collect(),
         )
     }
 
@@ -31,7 +38,7 @@ impl DistanceFinder {
         let len = self.0.len();
 
         if target_idx > current_idx {
-            *target_idx - *current_idx   
+            *target_idx - *current_idx
         } else if target_idx == current_idx {
             len
         } else {
@@ -60,7 +67,6 @@ fn solve_day02_part02_puzzle(input: &str) -> String {
 
     let mut available_program_chars = parse_program(input).counts();
     let mut program: Vec<char> = vec![];
-
 
     while !available_program_chars.is_empty() {
         let mut best: Option<(usize, char)> = None;

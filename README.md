@@ -65,7 +65,7 @@ Options:
 | :---: | :------------------- | :----: | :----: | :----------------------------------------------------------------------------: | :----------------------------------------: |
 |  01   | Dusty Shed           |   ✅    |   ✅    | [Source](https://github.com/lagmoellertim/aoc-2026/tree/main/src/solver/day01) | [AoC](https://adventofcode.com/2026/day/1) |
 |  02   | Fulminating Farmland |   ✅    |   ✅    | [Source](https://github.com/lagmoellertim/aoc-2026/tree/main/src/solver/day02) | [AoC](https://adventofcode.com/2026/day/2) |
-|  03   | TBD                  |   ⬜    |   ⬜    |                                       -                                        |                     -                      |
+|  03   | Foggy Forest         |   ✅    |   ✅    | [Source](https://github.com/lagmoellertim/aoc-2026/tree/main/src/solver/day03) | [AoC](https://adventofcode.com/2026/day/3) |
 |  04   | TBD                  |   ⬜    |   ⬜    |                                       -                                        |                     -                      |
 |  05   | TBD                  |   ⬜    |   ⬜    |                                       -                                        |                     -                      |
 |  06   | TBD                  |   ⬜    |   ⬜    |                                       -                                        |                     -                      |
